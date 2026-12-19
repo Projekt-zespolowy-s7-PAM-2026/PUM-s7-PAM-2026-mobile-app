@@ -53,4 +53,6 @@ dependencies {
     debugImplementation(libs.androidx.compose.ui.test.manifest)
     debugImplementation(libs.androidx.compose.ui.tooling)
     implementation("androidx.navigation:navigation-compose:2.10.2")
+    implementation("com.mapbox.maps:android-ndk27:11.37.1")
+    implementation("com.mapbox.extension:maps-compose-ndk27:11.37.1")
 }
