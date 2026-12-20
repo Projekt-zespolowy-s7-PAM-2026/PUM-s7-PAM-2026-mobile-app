@@ -1,6 +1,8 @@
 plugins {
     alias(libs.plugins.android.application)
     alias(libs.plugins.kotlin.compose)
+    alias(libs.plugins.ktlint)
+    alias(libs.plugins.detekt)
 }
 
 android {
@@ -33,8 +35,36 @@ android {
     buildFeatures {
         compose = true
     }
+    lint {
+        disable.addAll(
+            listOf(
+                "AndroidGradlePluginVersion",
+                "ComposeParameterOrder",
+                "GradleDependency",
+                "NewerVersionAvailable",
+                "ObsoleteSdkInt",
+                "OldTargetApi",
+            ),
+        )
+        abortOnError = true
+        textReport = true
+        checkDependencies = true
+    }
+}
+detekt {
+    buildUponDefaultConfig = true
+    allRules = false
+    config.setFrom(files("$rootDir/config/detekt/detekt.yml"))
 }
 
+ktlint {
+    android = true
+    ignoreFailures = false
+    reporters {
+        reporter(org.jlleitschuh.gradle.ktlint.reporter.ReporterType.PLAIN)
+        reporter(org.jlleitschuh.gradle.ktlint.reporter.ReporterType.CHECKSTYLE)
+    }
+}
 dependencies {
     implementation(platform(libs.androidx.compose.bom))
     implementation(libs.androidx.activity.compose)
@@ -51,4 +81,9 @@ dependencies {
     androidTestImplementation(libs.androidx.junit)
     debugImplementation(libs.androidx.compose.ui.test.manifest)
     debugImplementation(libs.androidx.compose.ui.tooling)
+    lintChecks(libs.compose.lint.checks)
+    detektPlugins(libs.compose.rules.detekt)
+}
+tasks.withType<io.gitlab.arturbosch.detekt.Detekt>().configureEach {
+    jvmTarget = "21"
 }
