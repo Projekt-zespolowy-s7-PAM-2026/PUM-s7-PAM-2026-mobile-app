@@ -1,0 +1,14 @@
+#!/bin/sh
+
+echo "Running ktlintCheck and detekt before commit..."
+
+./gradlew :app:ktlintCheck :app:detekt --daemon
+
+RESULT=$?
+if [ $RESULT -ne 0 ]; then
+    echo "Static analysis failed (ktlint/detekt). Fix the issues or run ./gradlew ktlintFormat before committing."
+    exit 1
+fi
+
+echo "All checks passed! Proceeding with commit."
+exit 0
