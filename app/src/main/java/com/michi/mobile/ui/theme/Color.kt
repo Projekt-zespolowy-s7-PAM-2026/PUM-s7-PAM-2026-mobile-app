@@ -2,10 +2,14 @@ package com.michi.mobile.ui.theme
 
 import androidx.compose.ui.graphics.Color
 
-val Purple80 = Color(0xFFD0BCFF)
-val PurpleGrey80 = Color(0xFFCCC2DC)
-val Pink80 = Color(0xFFEFB8C8)
-
-val Purple40 = Color(0xFF6650a4)
-val PurpleGrey40 = Color(0xFF625b71)
-val Pink40 = Color(0xFF7D5260)
+val MichiGreen = Color(0xFF2F5D3A)
+val MichiAmber = Color(0xFFD4A12A)
+val MichiPink = Color(0xFFE58A9B)
+val MichiLime = Color(0xFF8DBB3F)
+val MichiCream = Color(0xFFF4EEDC)
+val MichiSurface = Color(0xFFFBF7EA)
+val MichiGreenTint = Color(0xFFE6EBD3)
+val MichiBorder = Color(0xFFE2D9BE)
+val MichiDarkText = Color(0xFF2B2A22)
+val MichiMutedText = Color(0xFF7A7662)
+val MichiError = Color(0xFFB5483A)
