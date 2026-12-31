@@ -1,6 +1,6 @@
 package com.michi.mobile.di
 
-import com.michi.mobile.data.repository.TestAuthRepositoryImpl
+import com.michi.mobile.domain.repository.TestAuthRepositoryImpl
 import com.michi.mobile.domain.repository.AuthRepository
 import dagger.Binds
 import dagger.Module
