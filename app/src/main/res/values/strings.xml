@@ -1,3 +1,42 @@
 <resources>
     <string name="app_name" translatable="false">Michi</string>
+    <string name="login_heading">Welcome back, traveler!</string>
+    <string name="login_subtitle">Sign in to continue</string>
+    <string name="email_label" translatable="false">Email</string>
+    <string name="password_label">Password</string>
+    <string name="password_show">Show password</string>
+    <string name="password_hide">Hide password</string>
+    <string name="login_forgot_password">Forgot password?</string>
+    <string name="login_submit">Sign in</string>
+    <string name="login_or_divider">or</string>
+    <string name="login_continue_with_google">Continue with Google</string>
+    <string name="login_register_prompt">Don\'t have an account? Sign up</string>
+    <string name="login_error_empty_fields">Email and password are required</string>
+    <string name="login_error_failed">Login failed. Please try again.</string>
+    <string name="login_google_not_available">Google Sign-In is coming soon</string>
+    <string name="logo_content_description" translatable="false">Michi logo</string>
+    <string name="welcome_tagline_pl" translatable="false">Kilometry mijają, wspomnienia zostają</string>
+    <string name="welcome_tagline_en" translatable="false">Paths that fade. Memories that stay.</string>
+    <string name="welcome_login">Sign in</string>
+    <string name="welcome_register">Create account</string>
+    <string name="onboarding_skip">Skip</string>
+    <string name="onboarding_next">Next</string>
+    <string name="onboarding_start">Let\'s go!</string>
+    <string name="onboarding_title_1">Add your journey</string>
+    <string name="onboarding_desc_1">Save your routes step by step: by car, plane, or train.</string>
+    <string name="onboarding_title_2">See everything on the map</string>
+    <string name="onboarding_desc_2">All your trips and visited countries in one place.</string>
+    <string name="onboarding_title_3">Collect countries and stats</string>
+    <string name="onboarding_desc_3">Kilometers, countries, achievements.</string>
+
+    <string name="forgot_password_title">Forgot password?</string>
+    <string name="forgot_password_subtitle">Enter the email associated with your account and we\'ll send you a link to reset your password.</string>
+    <string name="forgot_password_submit">Send link</string>
+    <string name="forgot_password_invalid_email">Please enter a valid email address</string>
+
+    <string name="check_email_title">Check your inbox</string>
+    <string name="check_email_sent_to">We sent a password reset link to:</string>
+    <string name="check_email_instruction">Open the email and click the link to set a new password.</string>
+    <string name="check_email_spam_hint">Can\'t find it? Check your Spam or Promotions folder.</string>
+    <string name="back_to_login">Back to sign in</string>
 </resources>

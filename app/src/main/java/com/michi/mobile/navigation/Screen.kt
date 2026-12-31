@@ -17,4 +17,10 @@ sealed interface Screen {
 
     @Serializable
     data object Home : Screen
+
+    @Serializable
+    data object ForgotPassword : Screen
+
+    @Serializable
+    data class CheckEmail(val email: String) : Screen
 }

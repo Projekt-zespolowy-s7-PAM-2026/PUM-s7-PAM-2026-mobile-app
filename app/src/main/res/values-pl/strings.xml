@@ -1,4 +1,43 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Michi</string>
+
+    <string name="login_heading">Witaj z powrotem wędrowcze!</string>
+    <string name="login_subtitle">Zaloguj się</string>
+
+    <string name="password_label">Hasło</string>
+    <string name="password_show">Pokaż hasło</string>
+    <string name="password_hide">Ukryj hasło</string>
+    <string name="login_forgot_password">Nie pamiętasz hasła?</string>
+    <string name="login_submit">Zaloguj się</string>
+    <string name="login_or_divider">lub</string>
+    <string name="login_continue_with_google">Kontynuuj z Google</string>
+    <string name="login_register_prompt">Nie masz konta? Zarejestruj się</string>
+    <string name="login_error_empty_fields">E-mail i hasło są wymagane</string>
+    <string name="login_error_failed">Nie udało się zalogować. Spróbuj ponownie.</string>
+    <string name="login_google_not_available">Logowanie przez Google będzie dostępne wkrótce</string>
+
+
+
+    <string name="welcome_login">Zaloguj się</string>
+    <string name="welcome_register">Załóż konto</string>
+    <string name="onboarding_skip">Pomiń</string>
+    <string name="onboarding_next">Dalej</string>
+    <string name="onboarding_start">Zaczynamy!</string>
+    <string name="onboarding_title_1">Dodaj swoją podróż</string>
+    <string name="onboarding_desc_1">Zapisuj trasy etap po etapie: samochodem, samolotem, pociągiem.</string>
+    <string name="onboarding_title_2">Zobacz wszystko na mapie</string>
+    <string name="onboarding_desc_2">Wszystkie podróże i odwiedzone kraje w jednym miejscu.</string>
+    <string name="onboarding_title_3">Zbieraj kraje i statystyki</string>
+    <string name="onboarding_desc_3">Kilometry, kraje, osiągnięcia.</string>
+
+    <string name="forgot_password_title">Nie pamiętasz hasła?</string>
+    <string name="forgot_password_subtitle">Podaj adres e-mail przypisany do konta, a wyślemy Ci link do zresetowania hasła.</string>
+    <string name="forgot_password_submit">Wyślij link</string>
+    <string name="forgot_password_invalid_email">Podaj poprawny adres e-mail</string>
+
+    <string name="check_email_title">Sprawdź skrzynkę</string>
+    <string name="check_email_sent_to">Wysłaliśmy link do resetu hasła na adres:</string>
+    <string name="check_email_instruction">Otwórz wiadomość e-mail i kliknij w link, aby ustawić nowe hasło.</string>
+    <string name="check_email_spam_hint">Nie widzisz wiadomości? Sprawdź folder Spam lub Oferty.</string>
+    <string name="back_to_login">Wróć do logowania</string>
 </resources>

@@ -9,6 +9,7 @@ import androidx.compose.material3.dynamicLightColorScheme
 import androidx.compose.material3.lightColorScheme
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.graphics.Color
 
 private val LightColorScheme = lightColorScheme(
     primary = MichiGreen,
@@ -26,8 +27,16 @@ private val LightColorScheme = lightColorScheme(
 
 private val DarkColorScheme = darkColorScheme(
     primary = MichiLime,
+    onPrimary = MichiDarkText,
     secondary = MichiAmber,
     tertiary = MichiPink,
+    background = Color(0xFF121412),
+    surface = Color(0xFF1A1D1A),
+    surfaceVariant = Color(0xFF2B302B),
+    outline = Color(0xFF454B45),
+    onBackground = Color(0xFFEDEBE4),
+    onSurface = Color(0xFFEDEBE4),
+    onSurfaceVariant = Color(0xFFB5B2A8),
     error = MichiError,
 )
 

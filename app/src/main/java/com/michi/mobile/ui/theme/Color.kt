@@ -10,6 +10,10 @@ val MichiCream = Color(0xFFF4EEDC)
 val MichiSurface = Color(0xFFFBF7EA)
 val MichiGreenTint = Color(0xFFE6EBD3)
 val MichiBorder = Color(0xFFE2D9BE)
+
+val MichiSand = Color(0xFFE3D8BF)
+
+val MichiTeal = Color(0xFF1F7A6E)
 val MichiDarkText = Color(0xFF2B2A22)
 val MichiMutedText = Color(0xFF7A7662)
 val MichiError = Color(0xFFB5483A)
